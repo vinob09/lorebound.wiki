@@ -26,7 +26,7 @@
 * ## Quick Access
 	> As a returning user, I want quick access to my most recently viewed or
 	> edited character sheet and notes directly from the home page, as well
-	> as a calendar and scratch pad section for quick note taking.
+	> as a calendar.
 
 # Character Sheets
 * ## Create Character Sheets
