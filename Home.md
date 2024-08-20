@@ -8,4 +8,6 @@ This application, [Lorebound](https://lorebound.onrender.com), provides table-to
 
 ## [User Stories](https://github.com/vinob09/lorebound/wiki/User-Stories)
 
+## [Wireframes](https://github.com/vinob09/lorebound/wiki/Wireframes)
+
 
