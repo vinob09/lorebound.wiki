@@ -52,8 +52,7 @@
 	> confirmation steps to prevent accidental deletion and data loss.
 
 * ## Character Sheet Template
-	> As a user, I want to be able to save custom character sheet templates
-	> so that they can be reused or shared with others as a PDF export.
+	> As a user, I want to be able to reuse or share my character sheet with others as a PDF export.
 
 # Grimoires
 * ## Create Notes
