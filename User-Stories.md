@@ -32,7 +32,7 @@
 * ## Create Character Sheets
 	> As a user, I want to create new character sheets by filling out a
 	> detailed form, where the layout and design vary based on the TTRPG
-	> (e.g. D&D, Warhammer 40,000, Delta Green, Call of Cthulhu).
+	> (e.g. D&D, Warhammer 40,000, Delta Green).
 
 * ## View Character Sheets
 	> As a user, I want to view a list of all my character sheets, presented
