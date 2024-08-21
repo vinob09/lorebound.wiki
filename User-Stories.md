@@ -18,7 +18,7 @@
 
 # Character Sheets
 ### Create Character Sheets
-* As a logged in user, I want to create new character sheets by filling out a detailed form.
+* As a logged in user, I want to create new character sheets by filling out a detailed form for the Delta Green campaign.
 	* Future Feature: the layout and design vary based on the TTRPG (e.g. D&D, Warhammer 40,000, Delta Green).
 * When I am on the `/new-character` page, I can enter in character information such as skills and equipment information, that is dependent on the game system being used.
 * When I enter in invalid data, I should be informed as to to which fields need to be re-populated. 
