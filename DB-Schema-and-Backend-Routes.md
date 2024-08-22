@@ -130,7 +130,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ### Update a specific note
 * PUT `/api/notes/:note_id`
 * Request Body: `{ "title": "string", "content": "text", "url": "string" }`
-* Response: `200 OK` on success
+* Response: `200 OK` on success, `400 Bad Request` on validation errors
 
 ### Delete a specific note
 * DELETE `/api/notes/:note_id`
