@@ -1,6 +1,6 @@
 # *The schema and endpoints below currently do not display any of the future features planned*
 
-![Lorebound 2 Features (1)](https://github.com/user-attachments/assets/40ed5aa9-aa01-4d9f-9553-484a01e2cded)
+![Lorebound 2 Features (2)](https://github.com/user-attachments/assets/66f62e03-8b53-4c09-8887-116e16f47cbb)
 
 [DB Schema ](https://dbdiagram.io/d/Lorebound-2-Features-66c577bba346f9518ca2bf43)
 
