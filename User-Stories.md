@@ -49,7 +49,7 @@
 # Grimoires
 ### Create Notes
 * As a user, I want to create notes organized into sections, such as session notes or lore entries, with the ability to upload images to enhance the storytelling and world-building experience of that character.
-* When I am on the `/new-note` page, I can enter in a title and description for my new note. I can also enter in text content, and will have the ability to upload images within that content. 
+* On the `/note/new` page, I can enter in a title and description for my new note. I can also enter in text content, and will have the ability to upload images within that content. 
 * When I enter in invalid data, I should be informed as to to which fields need to be re-populated. 
 
 ### View Notes
@@ -62,13 +62,13 @@
 
 ### Edit Notes
 * As a user, I want to edit any of my notes to refine the content as the game or story evolves.
-* When I am on the `/notes/:note_id` page and click the "Edit" button, the form should become editable.
+* When I am on the `/note/edit/:note_id` page, the form should become editable.
 	* The fields on the form in "Edit" mode should be pre-populated with the current data, and should allow me to make changes directly in those fields. 
 * When I enter in invalid data, I should be informed as to to which fields need to be re-populated. 
 
 ### Delete Notes
 * As a user, I want to delete any of my notes, with confirmation steps to ensure I do not accidentally lose important information.
-* When I am on the `/notes/:note_id` page and click the "Delete" button, a confirmation pop up should appear asking to confirm the deletion of the note.
+* When I click the "Delete" button on any note tile, a confirmation pop up should appear asking to confirm the deletion of the note.
 
 # Future Feature: Dungeon Master (DM)
 ### Create NPC Sheets
