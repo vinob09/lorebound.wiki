@@ -1,8 +1,8 @@
 # *The schema and endpoints below currently do not display any of the future features planned*
 
-![New Lorebound ](https://github.com/user-attachments/assets/aaa95626-9508-447b-8012-7c39ae3d0c1c)
+![MVP of Lorebound](https://github.com/user-attachments/assets/773ad3e5-d460-488b-8e2d-4f7720d7ecf5)
 
-[DB Schema](https://dbdiagram.io/d/New-Lorebound-66d75311eef7e08f0e941e45)
+[DB Schema](https://dbdiagram.io/d/MVP-of-Lorebound-66d7821feef7e08f0e975668)
 
 # API Backend Routes
 
