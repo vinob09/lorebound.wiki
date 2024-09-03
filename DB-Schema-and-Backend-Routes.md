@@ -1,8 +1,8 @@
 # *The schema and endpoints below currently do not display any of the future features planned*
 
-![Lorebound 2 Features (2)](https://github.com/user-attachments/assets/66f62e03-8b53-4c09-8887-116e16f47cbb)
+![New Lorebound ](https://github.com/user-attachments/assets/aaa95626-9508-447b-8012-7c39ae3d0c1c)
 
-[DB Schema ](https://dbdiagram.io/d/Lorebound-2-Features-66c577bba346f9518ca2bf43)
+[DB Schema](https://dbdiagram.io/d/New-Lorebound-66d75311eef7e08f0e941e45)
 
 # API Backend Routes
 
@@ -58,7 +58,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ### Add a skill to a character
 * POST `/api/characters/:character_id/skills`
-* Request Body: `{ "skill_name": "string", "skill_level": "integer" }`
+* Request Body: `{ "skill_id": "integer", "skill_level": "integer" }`
 * Response: `201 Created` on success,
 
 ### Get list of skills for a specific character
@@ -67,7 +67,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ### Update a specific skill for a specific character
 * PUT `/api/characters/:character_id/skills/:skill_id`
-* Request Body: `{ "skill_name": "string", "skill_level": "integer" }`
+* Request Body: `{ "skill_level": "integer" }`
 * Response: `200 OK` on success
 
 ### Delete a specific skill for a specific character
@@ -76,40 +76,23 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Weapons and Armor Management
 
-### Add a weapon to a character
-* POST `/api/characters/:character_id/weapons`
-* Request Body: `{ "weapon_name": "string", "dice_pool": "string", "damage": "string", "extra_damage": "string", "armor_piercing": "integer", "salvo": "integer", "range": "string", "traits": "string" }`
+### Add an item (weapon or armor) to a character
+* POST `/api/characters/:character_id/items`
+* Request Body: `{ "item_type": "string", "name": "string", "attributes": { "dice_pool": "string", "damage": "string", "extra_damage": "string",
+"armor_piercing": "integer", "salvo": "integer", "range": "string", "traits": "string", "armor_rating": "integer" } }`
 * Response: `201 Created` on success
 
-### Get list of weapons for a specific character
-* GET `/api/characters/:character_id/weapons`
+### Get list of items for a specific character
+* GET `/api/characters/:character_id/items`
 * Response: `200 OK` on success
 
-### Update a specific weapon for a specific character
-* PUT `/api/characters/:character_id/weapons/:weapon_id`
-* Request Body: `{ "weapon_name": "string", "dice_pool": "string", "damage": "string", "extra_damage": "string", "armor_piercing": "integer", "salvo": "integer", "range": "string", "traits": "string" }`
+### Update a specific item for a specific character
+* PUT `/api/characters/:character_id/items/:item_id`
+* Request Body: `{ "name": "string", "attributes": { "dice_pool": "string", "damage": "string", "extra_damage": "string", "armor_piercing": "integer", "salvo": "integer", "range": "string", "traits": "string", "armor_rating": "integer" } }`
 * Response: `200 OK` on success
 
-### Delete a specific weapon for a specific character
-* DELETE `/api/characters/:character_id/weapons/:weapon_id`
-* Response: `200 OK` with JSON object `{ "message": "Successfully deleted" }`on success
-
-### Add armor to a specific character
-* POST `/api/characters/:character_id/armor`
-* Request Body: `{ "armor_name": "string", "armor_rating": "integer", "traits": "string" }`
-* Response: `201 Created` on success
-
-### Get list of armor for a specific character
-* GET `/api/characters/:character_id/armor`
-* Response: `200 OK` on success
-
-### Update specific armor for a specific character
-* PUT `/api/characters/:character_id/armor/:armor_id`
-* Request Body: `{ "armor_name": "string", "armor_rating": "integer", "traits": "string" }`
-* Response: `200 OK` on success
-
-### Delete specific armor for a specific character
-* DELETE `/api/characters/:character_id/armor/:armor_id`
+### Delete a specific item for a specific character
+* DELETE `/api/characters/:character_id/items/:item_id`
 * Response: `200 OK` with JSON object `{ "message": "Successfully deleted" }`on success
 
 ## Grimoire Management
