@@ -45,6 +45,10 @@ This web app uses the following API routes to dynamically update the page to cre
 * GET `/api/characters`
 * Response: `200 OK` on success
 
+### Get details of a specific character by id
+* GET `/api/characters/:character_id`
+* Response: `200 OK` on success
+
 ### Update a specific character (Delta Green specific)
 * PUT `/api/characters/deltagreen/:character_id`
 * Request Body: `{ "profession": "string", "employer": "string", "nationality": "string", "sex": "string", "age_dob": "string", "education_occupation_history": "string", "strength_score": "integer", "strength_x5": "integer", "strength_features": "string", "constitution_score": "integer", "constitution_x5": "integer", "constitution_features": "string", "dexterity_score": "integer", "dexterity_x5": "integer", "dexterity_features": "string", "intelligence_score": "integer", "intelligence_x5": "integer", "intelligence_features": "string", "power_score": "integer", "power_x5": "integer", "power_features": "string", "charisma_score": "integer", "charisma_x5": "integer", "charisma_features": "string", "hit_points_maximum": "integer", "hit_points_current": "integer", "willpower_points_maximum": "integer", "willpower_points_current": "integer", "sanity_points_maximum": "integer", "sanity_points_current": "integer", "breaking_point_maximum": "integer", "breaking_point_current": "integer", "physical_description": "string", "bonds": "string", "bonds_score": "integer", "motivations_mental_disorders": "string", "incidents_violence": "integer", "incidents_helplessness": "integer", "wounds_ailments": "string", "armor_gear": "string", "personal_details_notes": "string", "developments_home_family": "string", "special_training": "string", "skill_stat_used": "string" }`
