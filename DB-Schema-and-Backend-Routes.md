@@ -82,7 +82,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ### Add a weapon to a character (Delta Green specific)
 * POST `/api/characters/deltagreen/:character_id/weapons`
-* Request Body: `{ "name": "string", "skill_percentage": "float", "base_range": "float", "damage": "float", "armor_piercing": "integer", "lethality": "float", "kill_radius": "float", "ammo": "integer" }`
+* Request Body: `{ "name": "string", "skill_percentage": "float", "base_range": "string", "damage": "string", "armor_piercing": "string", "lethality": "float", "kill_radius": "string", "ammo": "integer" }`
 * Response: `201 Created` on success
 
 ### Get list of all weapons for a specific character (Delta Green specific)
@@ -91,7 +91,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ### Update a specific weapon for a specific character (Delta Green specific)
 * PUT `/api/characters/deltagreen/:character_id/weapons/:weapon_id`
-* Request Body: `{ "name": "string", "skill_percentage": "float", "base_range": "float", "damage": "float", "armor_piercing": "integer", "lethality": "float", "kill_radius": "float", "ammo": "integer" }`
+* Request Body: `{ "name": "string", "skill_percentage": "float", "base_range": "string", "damage": "string", "armor_piercing": "string", "lethality": "float", "kill_radius": "string", "ammo": "integer" }`
 * Response: `200 OK` on success
 
 ### Delete a specific weapon for a specific character (Delta Green specific)
