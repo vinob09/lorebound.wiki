@@ -37,8 +37,8 @@ This web app uses the following API routes to dynamically update the page to cre
 ## CharacterSheets
 
 ### Create a New Character (Delta Green specific)
-* POST `/api/characters/deltagreen`
-* Request Body: `{ "game_id": 1, "character_name": "string", "profession": "string", "employer": "string", "nationality": "string", "sex": "string", "age_dob": "string", "education_occupation_history": "string", "strength_score": "integer", "strength_x5": "integer", "strength_features": "string", "constitution_score": "integer", "constitution_x5": "integer", "constitution_features": "string", "dexterity_score": "integer", "dexterity_x5": "integer", "dexterity_features": "string", "intelligence_score": "integer", "intelligence_x5": "integer", "intelligence_features": "string", "power_score": "integer", "power_x5": "integer", "power_features": "string", "charisma_score": "integer", "charisma_x5": "integer", "charisma_features": "string", "hit_points_maximum": "integer", "hit_points_current": "integer", "willpower_points_maximum": "integer", "willpower_points_current": "integer", "sanity_points_maximum": "integer", "sanity_points_current": "integer", "breaking_point_maximum": "integer", "breaking_point_current": "integer", "physical_description": "string", "bonds": "string", "bonds_score": "string", "motivations_mental_disorders": "string", "incidents_violence": "integer", "incidents_helplessness": "integer", "wounds_ailments": "string", "armor_gear": "string", "personal_details_notes": "string", "developments_home_family": "string", "special_training": "string", "skill_stat_used": "string", "skills": [{"skill_id": "integer", "skill_level": "integer"}], "weapons": [{"name": "string", "skill_percentage": "integer", "base_range": "string", "damage": "string", "armor_piercing": "integer", "lethality": "integer", "kill_radius": "string", "ammo": "integer"}] }`
+* POST `/api/characters`
+* Request Body: `{ "game_id": 1, "player_id": "integer", "character_name": "string", "profession": "string", "employer": "string", "nationality": "string", "sex": "string", "age_dob": "string", "education_occupation_history": "string", "strength_score": "integer", "strength_x5": "integer", "strength_features": "string", "constitution_score": "integer", "constitution_x5": "integer", "constitution_features": "string", "dexterity_score": "integer", "dexterity_x5": "integer", "dexterity_features": "string", "intelligence_score": "integer", "intelligence_x5": "integer", "intelligence_features": "string", "power_score": "integer", "power_x5": "integer", "power_features": "string", "charisma_score": "integer", "charisma_x5": "integer", "charisma_features": "string", "hit_points_maximum": "integer", "hit_points_current": "integer", "willpower_points_maximum": "integer", "willpower_points_current": "integer", "sanity_points_maximum": "integer", "sanity_points_current": "integer", "breaking_point_maximum": "integer", "breaking_point_current": "integer", "physical_description": "string", "bonds": "string", "bonds_score": "string", "motivations_mental_disorders": "string", "incidents_violence": "integer", "incidents_helplessness": "integer", "wounds_ailments": "string", "armor_gear": "string", "personal_details_notes": "string", "developments_home_family": "string", "special_training": "string", "skill_stat_used": "string" }`
 * Response: `201 Created` on success, `400 Bad Request` on validation errors
 
 ### Get a list of characters for the logged-in user
@@ -50,8 +50,8 @@ This web app uses the following API routes to dynamically update the page to cre
 * Response: `200 OK` on success
 
 ### Update a specific character (Delta Green specific)
-* PUT `/api/characters/deltagreen/:character_id`
-* Request Body: `{ "profession": "string", "employer": "string", "nationality": "string", "sex": "string", "age_dob": "string", "education_occupation_history": "string", "strength_score": "integer", "strength_x5": "integer", "strength_features": "string", "constitution_score": "integer", "constitution_x5": "integer", "constitution_features": "string", "dexterity_score": "integer", "dexterity_x5": "integer", "dexterity_features": "string", "intelligence_score": "integer", "intelligence_x5": "integer", "intelligence_features": "string", "power_score": "integer", "power_x5": "integer", "power_features": "string", "charisma_score": "integer", "charisma_x5": "integer", "charisma_features": "string", "hit_points_maximum": "integer", "hit_points_current": "integer", "willpower_points_maximum": "integer", "willpower_points_current": "integer", "sanity_points_maximum": "integer", "sanity_points_current": "integer", "breaking_point_maximum": "integer", "breaking_point_current": "integer", "physical_description": "string", "bonds": "string", "bonds_score": "string", "motivations_mental_disorders": "string", "incidents_violence": "integer", "incidents_helplessness": "integer", "wounds_ailments": "string", "armor_gear": "string", "personal_details_notes": "string", "developments_home_family": "string", "special_training": "string", "skill_stat_used": "string", "skills": [{"skill_id": "integer", "skill_level": "integer"}], "weapons": [{"name": "string", "skill_percentage": "integer", "base_range": "string", "damage": "string", "armor_piercing": "integer", "lethality": "integer", "kill_radius": "string", "ammo": "integer"}] }`
+* PUT `/api/characters/:character_id`
+* Request Body: `{ "profession": "string", "employer": "string", "nationality": "string", "sex": "string", "age_dob": "string", "education_occupation_history": "string", "strength_score": "integer", "strength_x5": "integer", "strength_features": "string", "constitution_score": "integer", "constitution_x5": "integer", "constitution_features": "string", "dexterity_score": "integer", "dexterity_x5": "integer", "dexterity_features": "string", "intelligence_score": "integer", "intelligence_x5": "integer", "intelligence_features": "string", "power_score": "integer", "power_x5": "integer", "power_features": "string", "charisma_score": "integer", "charisma_x5": "integer", "charisma_features": "string", "hit_points_maximum": "integer", "hit_points_current": "integer", "willpower_points_maximum": "integer", "willpower_points_current": "integer", "sanity_points_maximum": "integer", "sanity_points_current": "integer", "breaking_point_maximum": "integer", "breaking_point_current": "integer", "physical_description": "string", "bonds": "string", "bonds_score": "string", "motivations_mental_disorders": "string", "incidents_violence": "integer", "incidents_helplessness": "integer", "wounds_ailments": "string", "armor_gear": "string", "personal_details_notes": "string", "developments_home_family": "string", "special_training": "string", "skill_stat_used": "string" }`
 * Response: `200 OK` on success, `400 Bad Request` on validation errors
 
 ### Delete a specific character
@@ -59,6 +59,11 @@ This web app uses the following API routes to dynamically update the page to cre
 * Response: `200 OK` with JSON object `{ "message": "Successfully deleted" }`on success
 
 ## Character Skills Management
+
+### Update a specific skill for a character
+* PUT `/api/characters/:character_id/skills/:skill_id`
+* Request Body: `{ "skill_level": "integer" }`
+* Response: `200 OK` on success, `400 Bad Request` on validation errors
 
 ### Get list of all skills for a specific character
 * GET `/api/characters/:character_id/skills`
@@ -70,8 +75,22 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Weapons Management
 
-### Get list of all weapons for a specific character (Delta Green specific)
-* GET `/api/characters/deltagreen/:character_id/weapons`
+### Create a New Weapon for a character
+* POST `/api/characters/:character_id/weapons`
+* Request Body: `{ "character_id": "integer", "name": "string", "skill_percentage": "float", "base_range": "string", "damage": "string", "armor_piercing": "integer", "lethality": "float", "kill_radius": "string", "ammo": "integer" }`
+* Response: `201 Created` on success, `400 Bad Request` on validation errors
+
+### Update a specific weapon for a character
+* PUT `/api/characters/:character_id/weapons/:weapon_id`
+* Request Body: `{ "character_id": "integer", "name": "string", "skill_percentage": "float", "base_range": "string", "damage": "string", "armor_piercing": "integer", "lethality": "float", "kill_radius": "string", "ammo": "integer" }`
+* Response: `200 OK` on success, `400 Bad Request` on validation errors
+
+### Delete a specific weapon for a character
+* DELETE `/api/characters/:character_id/weapons/:weapon_id`
+* Response: `200 OK` with JSON object `{ "message": "Successfully deleted" }`on success
+
+### Get list of all weapons for a specific character 
+* GET `/api/characters/:character_id/weapons`
 * Response: `200 OK` on success
 
 ## Grimoire Management
