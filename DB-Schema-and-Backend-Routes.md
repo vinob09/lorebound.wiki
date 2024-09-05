@@ -45,7 +45,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * GET `/api/characters`
 * Response: `200 OK` on success
 
-### Get details of a specific character by id
+### Get details of a specific character 
 * GET `/api/characters/:character_id`
 * Response: `200 OK` on success
 
