@@ -63,9 +63,9 @@ This web app uses the following API routes to dynamically update the page to cre
 ### Add a skill to a character
 * POST `/api/characters/:character_id/skills`
 * Request Body: `{ "skill_id": "integer", "skill_level": "integer" }`
-* Response: `201 Created` on success,
+* Response: `201 Created` on success
 
-### Get list of skills for a specific character
+### Get list of all skills for a specific character
 * GET `/api/characters/:character_id/skills`
 * Response: `200 OK` on success
 
@@ -74,9 +74,9 @@ This web app uses the following API routes to dynamically update the page to cre
 * Request Body: `{ "skill_level": "integer" }`
 * Response: `200 OK` on success
 
-### Delete a specific skill for a specific character
-* DELETE `/api/characters/:character_id/skills/:skill_id`
-* Response: `200 OK` with JSON object `{ "message": "Successfully deleted" }`on success
+### Get a list of all skills
+* GET `/api/skills`
+* Response: `200 OK` on success
 
 ## Weapons Management
 
